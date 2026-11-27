@@ -1,9 +1,5 @@
 ![Banner](https://raw.githubusercontent.com/14ag/KUZA-DEV-Docker-challenge/banner/banner.webp)
 
-![Banner](https://raw.githubusercontent.com/14ag/template-repo/banner/banner.webp)
-
-![Banner](./assets/banner.webp)
-
 ## template repo
 
 - /.vscode/prune-history-to-workspace.ps1
